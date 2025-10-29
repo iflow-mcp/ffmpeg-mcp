@@ -1,5 +1,5 @@
 [project]
-name = "ffmpeg-mcp"
+name = "iflow-mcp_ffmpeg-mcp"
 version = "0.1.4"
 description = "使用ffmpeg,对视频进行裁剪，拼接，滤镜等操作"
 readme = "README.md"
